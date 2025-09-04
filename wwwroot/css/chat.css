@@ -1,0 +1,47 @@
+﻿.chat-card {
+    border-radius: 1rem;
+    overflow: hidden;
+    background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+}
+
+.bg-gradient-primary {
+    background: linear-gradient(90deg, #6366f1 0%, #3b82f6 100%) !important;
+}
+
+.chat-body {
+    min-height: 350px;
+    max-height: 350px;
+    overflow-y: auto;
+    background: #f1f5f9;
+    padding: 1rem;
+}
+
+#messagesList li {
+    margin-bottom: 0.75rem;
+    padding: 0.5rem 1rem;
+    border-radius: 1.5rem;
+    max-width: 75%;
+    word-break: break-word;
+    display: inline-block;
+    clear: both;
+}
+
+    #messagesList li.you {
+        background: linear-gradient(90deg, #a5b4fc 0%, #60a5fa 100%);
+        color: #fff;
+        align-self: flex-end;
+        float: right;
+        text-align: right;
+    }
+
+    #messagesList li.other {
+        background: #fff;
+        color: #22223b;
+        border: 1px solid #e0e7ff;
+        float: left;
+        text-align: left;
+    }
+
+.card-footer {
+    border-top: 1px solid #e0e7ff;
+}
